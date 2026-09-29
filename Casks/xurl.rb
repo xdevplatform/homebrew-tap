@@ -6,25 +6,25 @@ cask "xurl" do
     end
   end
 
-  version "1.3.2"
+  version "1.3.4"
 
   on_macos do
     on_arm do
-      sha256 "08fa0a17a7357ffaddf55a108d9ab415600c651479a18c49eac54c1136e457e8"
+      sha256 "7097f8b124fa0e82a56610b678f19f73f0f383f43bea7c8dc91b90ac13895181"
       url "https://github.com/xdevplatform/xurl/releases/download/v#{version}/xurl_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3260f2fdc0bdf66f671fe00c23552779dff728f948c0ed4a1b3b50e18e3275f9"
+      sha256 "b719a154e42e03f8f0955b72920de76d98cfad5ab5b923819d7d1b16692bf7cf"
       url "https://github.com/xdevplatform/xurl/releases/download/v#{version}/xurl_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "55c1bc7eda484718e5218e47af4bfd2b24343bb96fcb5585143c843ce17f4ddf"
+      sha256 "6b17519a6d7ba012c177b5091df960acbf59bf14b102b0558aa6d9f65eb66afe"
       url "https://github.com/xdevplatform/xurl/releases/download/v#{version}/xurl_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d8d04dfd2aca03178815f2b9bb00f56a02c7513ccf2df5e3fddc48dc67bc1aa4"
+      sha256 "930b93e49d46664b8720fbdab3d16705641ba8c0c232b2f72b739ce635f57e43"
       url "https://github.com/xdevplatform/xurl/releases/download/v#{version}/xurl_Linux_x86_64.tar.gz"
     end
   end
